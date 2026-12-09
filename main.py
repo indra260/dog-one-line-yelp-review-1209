@@ -1,17 +1,18 @@
-"""A Dog's One-Line Yelp Review, v2: write the single judged line.
+"""A Dog's One-Line Yelp Review, v3: write the single judged line.
 
-Thesis: to a dog, whoever controls breakfast controls the household.
-The automatic feeder never delays, never lies about a meal already
-eaten, and so it outranks the owner, who is demoted to the one job
-the machine cannot do: walkies. The five stars are the promotion
-ceremony, and the last clause is the demotion notice.
+Thesis: to a dog, the best seat in the house is under the toddler's
+high chair, because food falls there. Peas, toast, and once a
+perfect meatball rain down, so the five stars are a weather rating
+and the last clause is the forecast: best weather in the house.
+Chosen by internal duel (DUEL.md) over the v2 automatic-feeder
+line after that entry fell to #645 in round 2.
 """
 
 import os
 
 ENTRY = (
-    "★★★★★ Automatic feeder: breakfast drops at 6:00 sharp and never "
-    "says 'you just ate'; my owner has been demoted to walkies."
+    "★★★★★ Toddler's high chair: rains peas, toast, and once a "
+    "perfect meatball; best weather in the house."
 )
 
 
