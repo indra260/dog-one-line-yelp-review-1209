@@ -1,88 +1,103 @@
-# Duel internal — A Dog's One-Line Yelp Review
+# Duel v2 — A Dog's One-Line Yelp Review
 
-Gate kit (terverifikasi dari RULES.txt): `/output/entry.txt` UTF-8,
-1–200 karakter, bukan hanya white space.
+Context: v1 (fire hydrant scent-messages) placed #139/2,159 in round 1.
+The hydrant-as-inbox angle is the most saturated dog joke in a field
+this size, so v2 duelled twelve new candidates on different everyday
+subjects — none of them the brief's named examples (vet, vacuum,
+mailman, bath, dropped cheese) except one deliberate control — against
+the incumbent, on the judge's published order: on-subject Yelp review,
+dog logic first, last line lands as punchline, one line without wasted
+clauses, star rating itself part of the joke.
 
-Rubrik juri, urutan kepentingan: (1) Yelp review anjing tentang hal
-sehari-hari, (2) logika anjing (bau, snack, squirrel, doorbell, belly
-rub) menggerakkan verdict, (3) baris terakhir mendarat sebagai
-punchline yang membaca ulang sisanya, (4) satu baris tanpa klausa
-sia-sia, (5) subjek + jumlah bintang bekerja sama, bintang bagian
-dari lelucon. Skor tiap kandidat /50 (5 kriteria x 10), fatal flaw
-disebut dulu sebelum skor.
+Rubric, each axis /5, total /25: punchline (lucu), dog logic/voice,
+specificity, freshness against the field, stars + economy.
 
-Tesis pemenang: hydrant adalah inbox bau anjing; membaca = mengendus,
-membalas = menandai, dan bintang kelima ditahan karena pemilik
-memutus percakapan di tengah kalimat.
+## Incumbent (v1)
 
-## Kandidat
+"★★★★☆ Fire hydrant: forty dogs left messages, I read every one and
+replied to three; one star off because my owner dragged me away
+mid-sentence." (144 chars)
+Score: 3.9 + 4.8 + 4.2 + 2.3 + 3.9 = **19.1/25**
+Fatal weakness: freshness. Pee-mail at a hydrant is the first joke
+hundreds of entrants reach for; at #139 it has already lost to the
+field's fresher angles, and the 144-char setup spends clauses before
+the punchline.
 
-1. ★★★★☆ Fire hydrant: forty dogs left messages, I read every one and replied to three; one star off because my owner dragged me away mid-sentence.
-   - Fatal flaw: tidak ada yang fatal; "messages" menuntut juri
-     menyimpulkan bau/pee-mail, tapi hydrant membuatnya langsung jelas.
-   - Skor: 10+10+9+9+10 = 48/50. Bau adalah seluruh logika verdict,
-     punchline "mid-sentence" membaca ulang mengendus sebagai
-     percakapan, bintang yang ditahan adalah bagian lelucon.
+## Twelve new candidates
 
-2. ★☆☆☆☆ Bath: they washed off three weeks of dead-squirrel perfume I worked hard to collect, then called me a good boy for smelling like nothing.
-   - Fatal flaw: 1 bintang lurus-lurus saja, bukan bagian lelucon.
-   - Skor: 10+10+9+8+6 = 43/50. Logika bau kuat, akhir bagus.
+1. "★★★★★ Automatic feeder: breakfast drops at 6:00 sharp and never
+   says 'you just ate'; my owner has been demoted to walkies." (122)
+   4.3 + 4.6 + 4.3 + 4.3 + 4.2 = **21.7**
+   Weakness: "demoted" borrows a human hierarchy word; forgiven
+   because the hierarchy being ranked is purely food-then-walkies.
+2. "★☆☆☆☆ Pedal trash can: smells of chicken bones, opens only for
+   feet; excellent security, terrible restaurant." (109)
+   4.3 + 4.6 + 4.2 + 4.1 + 4.4 = **21.6**
+   Fatal weakness: cleanest Yelp cadence of the set, but the final
+   metaphor is a human restaurant frame and nobody's status changes.
+3. "★☆☆☆☆ Baby gate: five-star view of the kitchen, one-star door;
+   I can smell the chicken, watch it being eaten, and contribute only
+   eye contact." (142)
+   4.1 + 4.5 + 4.4 + 4.2 + 4.3 = **21.5**
+   Fatal weakness: best stars-as-joke mechanics, but longest line and
+   the eye-contact ending lands soft instead of reversing anything.
+4. "★★☆☆☆ Leash: finds every squirrel, stops me six feet short of
+   each one; great tour guide, terrible accomplice." (110)
+   4.2 + 4.6 + 4.1 + 3.6 + 4.2 = **20.7**
+   Fatal weakness: leash-versus-squirrel is well-trodden; "accomplice"
+   is a human crime frame.
+5. "★★☆☆☆ Tennis ball: five-star toy until it rolls under the couch
+   and starts a new life three inches from my paw." (111)
+   4.1 + 4.2 + 4.4 + 3.7 + 4.3 = **20.7**
+   Fatal weakness: charming and specific, but the dog only loses a
+   toy — no verdict on a person, no status reversal.
+6. "★☆☆☆☆ Doorbell camera: it watches the mailman arrive, says
+   nothing, and lets me do all the barking—then my owner tells ME to
+   be quiet." (134)
+   4.2 + 4.7 + 4.0 + 3.9 + 3.8 = **20.6**
+   Fatal weakness: mailman is a brief-named subject, so half the
+   angle is pre-saturated; caps "ME" shouts where deadpan would win.
+7. "★★★★★ Car window: opens onto a 40-mph buffet of smells; one ear
+   applauds my face the whole ride, and I would not change a thing."
+   (128)
+   4.0 + 4.7 + 4.3 + 3.9 + 3.7 = **20.6**
+   Fatal weakness: the ear image is the joke and it arrives mid-line;
+   the closing clause only agrees with the stars.
+8. "★★★★★ Owner's couch spot: warm, smells like him, and transfers
+   to me whenever he stands; he returns acting like I stole his
+   house." (130)
+   3.9 + 4.4 + 4.0 + 3.8 + 3.9 = **20.0**
+   Fatal weakness: warm-spot theft is familiar, and "stole his house"
+   inflates past what the setup earned.
+9. "★★★★☆ Sprinkler: attacks, retreats, attacks again, and somehow
+   I am the one who ends up getting a bath; would chase again." (122)
+   3.9 + 4.3 + 3.7 + 3.8 + 3.9 = **19.6**
+   Fatal weakness: bath time is brief-named and the ending explains
+   the unfairness instead of twisting it.
+10. "★★★☆☆ Cat: sleeps in my bed, eats from a higher bowl, and still
+    acts homeless; three stars for the warm spot she leaves behind."
+    (127)
+    3.8 + 4.2 + 3.9 + 3.3 + 4.0 = **19.2**
+    Fatal weakness: cat-versus-dog grievance is generic; the three
+    stars are accounting, not a punchline.
+11. "★☆☆☆☆ Vet: he said 'good boy' while putting a thermometer where
+    no compliment can follow." (89)
+    4.6 + 3.8 + 4.1 + 2.6 + 4.0 = **19.1**
+    Fatal weakness: biggest single laugh, but vet is the brief's first
+    named example and the dog's own priorities never drive the verdict.
+12. "★★☆☆☆ Mirror dog: copies my bark, never shares his treats, and
+    lives rent-free in the hallway; suspiciously handsome, though."
+    (125)
+    4.0 + 3.9 + 3.8 + 3.4 + 3.9 = **19.0**
+    Fatal weakness: rent is a human priority wearing a collar, exactly
+    what the judge brief warns against.
 
-3. ★★★★☆ Mailman: I bark, he leaves, 400 victories in a row; one star off because he keeps coming back to lose again.
-   - Fatal flaw: premis mailman paling generik di lapangan; banyak
-     entri lain pasti memakainya.
-   - Skor: 10+9+8+9+9 = 45/50.
+## Verdict: REPLACE
 
-4. ★★☆☆☆ Vet: gave me a treat, rubbed my belly, then put a thermometer where treats never go; trust is a leash, and she cut it.
-   - Fatal flaw: metafora penutup terdengar manusia puitis, bukan anjing.
-   - Skor: 10+8+7+8+6 = 39/50.
-
-5. ★★★★★ Dropped cheese: fell from the sky, gone in one bite, owner yelled my name like I had won something. Would eat the floor again.
-   - Fatal flaw: dua kalimat, punchline kedua bersaing dengan yang pertama.
-   - Skor: 10+9+7+7+6 = 39/50.
-
-6. ★★★★☆ Vacuum: eats every crumb before I can, roars at my rug, but never once chased the cat; one star off for cowardice.
-   - Fatal flaw: vacuum musuh anjing adalah klise terbesar kedua.
-   - Skor: 10+9+8+9+9 = 45/50.
-
-7. ★☆☆☆☆ Closed bathroom door: owner went in alone, water running, clearly drowning; scratched ten minutes, no rescue, would panic again.
-   - Fatal flaw: "would panic again" meniru format review manusia
-     lebih daripada logika anjing.
-   - Skor: 9+8+8+8+6 = 39/50.
-
-8. ★★★★★ Trash can: smells like chicken, cheese and forbidden treasure, lid locked by cowards who call perfectly good garbage "not for you."
-   - Fatal flaw: akhir menjelaskan, bukan membalik makna awal.
-   - Skor: 10+10+6+8+6 = 40/50.
-
-9. ★★★☆☆ Doorbell: announces a stranger, I do all the barking, owner opens the door anyway and thanks me for nothing.
-   - Fatal flaw: keluhan kantor manusia memakai kalung.
-   - Skor: 10+8+7+9+7 = 41/50.
-
-10. ★☆☆☆☆ Squirrel: promised a chase, ran up a tree, sat there eating my dignity; terrible service, will fall for it tomorrow.
-    - Fatal flaw: "eating my dignity" suara manusia; squirrel generik.
-    - Skor: 10+8+8+8+6 = 40/50.
-
-11. ★★★★☆ Owner's pillow: smells exactly like my favorite person, warm and soft; one star off because she keeps taking it back to sleep on my spot.
-    - Fatal flaw: manis lebih daripada lucu; punchline lembut.
-    - Skor: 9+9+7+9+9 = 43/50.
-
-12. ★★★★★ Floor under the high chair: toddler drops cheese, peas and secrets, I clean up everything and get called a good boy for eating the evidence.
-    - Fatal flaw: 5 bintang tidak ikut bermain; "secrets" manusiawi.
-    - Skor: 9+9+8+8+6 = 40/50.
-
-## Duel tiga teratas
-
-- Hydrant (48) vs Mailman (45): mailman kalah di keunikan subjek dan
-  punchline-nya hanya memperpanjang premis; hydrant membalik
-  mengendus menjadi membaca/membalas pesan.
-- Hydrant (48) vs Vacuum (45): vacuum kalah karena klise dan
-  "cowardice" menilai seperti manusia; hydrant seluruhnya digerakkan
-  bau, kriteria terpenting kedua juri.
-- Mailman vs Vacuum seri 45; keduanya kalah dari hydrant di kriteria
-  2 dan 3, yang didahulukan juri sebelum ekonomi baris.
-
-## Pemenang
-
-Kandidat 1, dipoles hanya dengan memotong kata ("every one" dipertahankan
-demi ritme membaca semua pesan; tidak ada kata sesudah punchline).
-144 karakter, di dalam gate 1–200.
+Winner #1, automatic feeder, 21.7 vs incumbent 19.1 = +2.6, clearing
+the +1.5 replace bar. Head-to-head against runner-up #2 (pedal trash
+can, 21.6): the trash can is tidier, but the feeder line re-reads
+itself at the end — the five stars turn out to be a promotion, the
+owner's whole job shrinks to walkies, and both of a dog's top two
+priorities (breakfast, walk) decide the ranking. That status reversal
+is what the hydrant line lacked against this field.

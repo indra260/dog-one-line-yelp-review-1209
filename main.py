@@ -1,19 +1,17 @@
-"""A Dog's One-Line Yelp Review: write the single judged line.
+"""A Dog's One-Line Yelp Review, v2: write the single judged line.
 
-The joke is built from a dog's nose-first view of the world: a fire
-hydrant is not street furniture, it is an inbox. Other dogs have left
-scent messages on it, reading them means sniffing every one, and
-replying means marking it back. The withheld fifth star is blamed on
-the owner, who ends the conversation by dragging the reviewer away
-mid-sentence.
+Thesis: to a dog, whoever controls breakfast controls the household.
+The automatic feeder never delays, never lies about a meal already
+eaten, and so it outranks the owner, who is demoted to the one job
+the machine cannot do: walkies. The five stars are the promotion
+ceremony, and the last clause is the demotion notice.
 """
 
 import os
 
 ENTRY = (
-    "★★★★☆ Fire hydrant: forty dogs left messages, I read every one "
-    "and replied to three; one star off because my owner dragged me "
-    "away mid-sentence."
+    "★★★★★ Automatic feeder: breakfast drops at 6:00 sharp and never "
+    "says 'you just ate'; my owner has been demoted to walkies."
 )
 
 
@@ -22,7 +20,8 @@ def check_gate(text):
     assert isinstance(text, str)
     assert 1 <= len(text) <= 200, len(text)
     assert text.strip(), "entry must not be only white space"
-    assert "\n" not in text, "the review stays one line"
+    assert "\n" not in text and "\r" not in text, "one line only"
+    assert text == text.strip(), "no padding around the review"
     assert text.count("★") + text.count("☆") == 5, "stars and all"
     text.encode("utf-8")
 
